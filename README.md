@@ -41,6 +41,7 @@ My daily leetcode submissions
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Vamshi-78/LeetCode-Solutions/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0141-linked-list-cycle](https://github.com/Vamshi-78/LeetCode-Solutions/tree/master/0141-linked-list-cycle) |
 | [0143-reorder-list](https://github.com/Vamshi-78/LeetCode-Solutions/tree/master/0143-reorder-list) |
+| [0206-reverse-linked-list](https://github.com/Vamshi-78/LeetCode-Solutions/tree/master/0206-reverse-linked-list) |
 | [0706-design-hashmap](https://github.com/Vamshi-78/LeetCode-Solutions/tree/master/0706-design-hashmap) |
 ## Two Pointers
 |  |
@@ -317,6 +318,7 @@ My daily leetcode submissions
 | ------- |
 | [0050-powx-n](https://github.com/Vamshi-78/LeetCode-Solutions/tree/master/0050-powx-n) |
 | [0143-reorder-list](https://github.com/Vamshi-78/LeetCode-Solutions/tree/master/0143-reorder-list) |
+| [0206-reverse-linked-list](https://github.com/Vamshi-78/LeetCode-Solutions/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/Vamshi-78/LeetCode-Solutions/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/Vamshi-78/LeetCode-Solutions/tree/master/0509-fibonacci-number) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Vamshi-78/LeetCode-Solutions/tree/master/3483-unique-3-digit-even-numbers) |
