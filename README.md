@@ -399,6 +399,7 @@ My daily leetcode submissions
 | [0145-binary-tree-postorder-traversal](https://github.com/Vamshi-78/LeetCode-Solutions/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/Vamshi-78/LeetCode-Solutions/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Vamshi-78/LeetCode-Solutions/tree/master/0543-diameter-of-binary-tree) |
+| [0700-search-in-a-binary-search-tree](https://github.com/Vamshi-78/LeetCode-Solutions/tree/master/0700-search-in-a-binary-search-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -435,6 +436,7 @@ My daily leetcode submissions
 | [0145-binary-tree-postorder-traversal](https://github.com/Vamshi-78/LeetCode-Solutions/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/Vamshi-78/LeetCode-Solutions/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Vamshi-78/LeetCode-Solutions/tree/master/0543-diameter-of-binary-tree) |
+| [0700-search-in-a-binary-search-tree](https://github.com/Vamshi-78/LeetCode-Solutions/tree/master/0700-search-in-a-binary-search-tree) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -562,4 +564,8 @@ My daily leetcode submissions
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/Vamshi-78/LeetCode-Solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0933-number-of-recent-calls](https://github.com/Vamshi-78/LeetCode-Solutions/tree/master/0933-number-of-recent-calls) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0700-search-in-a-binary-search-tree](https://github.com/Vamshi-78/LeetCode-Solutions/tree/master/0700-search-in-a-binary-search-tree) |
 <!---LeetCode Topics End-->
