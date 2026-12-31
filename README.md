@@ -655,6 +655,7 @@ My daily leetcode submissions
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/Vamshi-78/LeetCode-Solutions/tree/master/0547-number-of-provinces) |
+| [1791-find-center-of-star-graph](https://github.com/Vamshi-78/LeetCode-Solutions/tree/master/1791-find-center-of-star-graph) |
 ## Binary Indexed Tree
 |  |
 | ------- |
